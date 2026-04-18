@@ -1,0 +1,23 @@
+{
+  "name": "web_aut_edvards_kazmers_final_task",
+  "version": "1.0.0",
+  "description": "Testing nIT",
+  "homepage": "https://github.com/kazmersedvards/WEB_AUT_EDVARDS_KAZMERS_FINAL_TASK#readme",
+  "bugs": {
+    "url": "https://github.com/kazmersedvards/WEB_AUT_EDVARDS_KAZMERS_FINAL_TASK/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kazmersedvards/WEB_AUT_EDVARDS_KAZMERS_FINAL_TASK.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cypress": "^15.14.0"
+  }
+}
